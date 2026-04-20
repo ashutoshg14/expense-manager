@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+}
+
+.container {
+  width: 550px;
+  margin: 50px auto;
+  background:ivory;
+  padding: 20px;
+  border: 1.50px solid green;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color:lightseagreen;
+  text-decoration: underline wavy green;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+form input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #4caf50;
+}
+
+form button {
+  padding: 8px 14px;
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #43a047;
+}
+
+.total {
+  text-align: center;
+  margin: 15px 0;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.expense-list {
+  margin-top: 10px;
+}
+
+.expense-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.expense-items span {
+  font-size: 14px;
+  color: #333;
+}
+
+.expense-items button {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.expense-items button:hover {
+  background: #c62828;
+}
+.no-expes {
+  text-align: center;
+  color: red;
+  font-weight: 600;
+}
